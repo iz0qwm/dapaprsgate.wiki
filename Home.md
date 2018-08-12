@@ -28,7 +28,7 @@ Si riceverà una risposta con:
 
 ###### Se su APRS vuoi ricevere messaggi dal DAPNET devi:  
 **1.** essere registrato anche su DAPNET (con RIC)  
-**2.** Scrivere nel messaggio di stato la parola POCGAT  
+**2.** Scrivere nel messaggio di stato (_status message_ tra le configurazioni APRS della tua radio) la parola POCGAT  
 Es. __Raffaello www.kwos.it su DACIA DUSTER - POCGAT__
   
 Messaggi da DAPNET -> APRS
