@@ -2,7 +2,7 @@ Due software sono necessari.
 
 **dapaprsgate.py** si occupa della trasmissione da APRS a DAPNET. Si collega al server aprs e rimane in ascolto.
 Inoltre, crea una lista di nominativi che vogliono essere raggiunti da dapnet su aprs. che verrà letta dall'altro software che si occupa dei messaggi da DAPNET ad APRS.
-Questa lista viene rinnovata ogni 20 minuti.
+Questa lista viene rinnovata ogni 5 minuti.
 
 **dapaprsgate_trx.py** si occupa della trasmissione da DAPNET ad APRS.
 Usa un altro server APRS per inviare i messaggi.
